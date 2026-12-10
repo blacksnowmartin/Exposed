@@ -1,1 +1,15 @@
-gAAAAABpwmAuuDPnKC9KvGIPCrtroRViiTe5GfGmxDSk2YhAMU-7ZwqgBVbaBVMk51iziiUfEBTwDvrBvnuqdyD0Mw649vdEPTtTvYvbfW__IBGMJIZnUzcJbao8QlErtuBTUXAFQ1TS5J0E7UEJx6QDoV6-oVE8bktfENhFp2JmAmNqs7pSthMQeqphoBM2oQ8sZKmOT9TOl4Q028oKoAsPJzwVaHBfS4qDtKr4_RKy0aOPLCs0rpK4Bgqx4ERA6qgOe1OA3s9V
+# Exposed
+
+Personal notes and small local experiments. This is not a packaged toolset and it is not meant to be run as-is.
+
+## Layout
+
+- `Games` — terminal games
+- `Nmap` — scan notes and a couple of packet-capture drafts
+- `Forensics`, `Git`, `NetAlmoner` — short notes
+- `phis-sim` — local web demo
+- Remaining folders — unfinished drafts
+
+## Caution
+
+Read a script before you run it. Some of them rewrite files or watch the network. Do not point them at this repository, personal folders, or any system you do not own.
